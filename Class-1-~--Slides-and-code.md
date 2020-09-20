@@ -1,0 +1,3 @@
+[PDF of how to setup your breadboard](https://github.com/BleepLabs/Arduino-Light-And-Sound/raw/master/extras/Class%201%20notes%20-%20First%20circuits%20and%20code.pdf)  
+  
+[Week 1 code as a zip file](https://downgit.github.io/#/home?url=https://github.com/BleepLabs/Arduino-Light-And-Sound/tree/master/Class_1)  
