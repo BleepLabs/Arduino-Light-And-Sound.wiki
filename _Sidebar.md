@@ -1,5 +1,5 @@
 ### General info
-["Cheat Sheet"](https://github.com/BleepLabs/Arduino-Light-And-Sound/wiki/General-info-%22cheat-sheet%22)  
+[Cheat Sheet](https://github.com/BleepLabs/Arduino-Light-And-Sound/wiki/General-info-%22cheat-sheet%22)  
 [Pins](https://github.com/BleepLabs/Arduino-Light-And-Sound/wiki/Teensy-3.2-Pins)  
   
   
