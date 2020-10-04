@@ -7,5 +7,10 @@
 ### Class 2     
 [Breadboard notes](https://github.com/BleepLabs/Arduino-Light-And-Sound/raw/master/extras/Class%202%20breadboard%20setup.pdf)  
 [Code zip](https://downgit.github.io/#/home?url=https://github.com/BleepLabs/Arduino-Light-And-Sound/tree/master/Class_2)  
+  
+  
+### Class 3     
+[Breadboard notes](https://github.com/BleepLabs/Arduino-Light-And-Sound/raw/master/extras/Class%202%20breadboard%20setup.pdf) (same as 2)
+[Code zip](https://downgit.github.io/#/home?url=https://github.com/BleepLabs/Arduino-Light-And-Sound/tree/master/Class_3)  
 
   
