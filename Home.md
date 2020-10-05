@@ -11,6 +11,7 @@
   
 ### Class 3     
 [Breadboard notes](https://github.com/BleepLabs/Arduino-Light-And-Sound/raw/master/extras/Class%202%20breadboard%20setup.pdf) (same as 2)  
+[Code notes](https://github.com/BleepLabs/Arduino-Light-And-Sound/wiki/Class-3-notes)  
 [Code zip](https://downgit.github.io/#/home?url=https://github.com/BleepLabs/Arduino-Light-And-Sound/tree/master/Class_3)    
 
   
