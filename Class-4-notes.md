@@ -8,8 +8,8 @@ Sometimes we want a variable to get to a certain value and then reset to another
   
 ### -= (Minus Equal)  
 But what if we want `j` to increment by more than one?  
-If we just go back to 0 we'll loose the remainder.  Sometimes you want that but what if we want to wrap around.  
-
+If we just go back to 0 we'll loose the remainder.  Sometimes that's waht needed but what if you want it to wrap around?   
+  
 Lets say we want to continuously add values to the hue of a light. We can't go over 1.0 but we don't want to rest back to 0. One method would be subtracting the highest value, 1.0, each time we go over that value.  
   
 `hue +=.3;`  
@@ -18,8 +18,8 @@ Lets say we want to continuously add values to the hue of a light. We can't go o
 `}   `  
   
 Here we've maintained the remainder. If we come in with 1.5 we get .5.  
-But what if we come in with 2.5?
-
+But what if we come in with 2.5?  
+  
 ### While  
 [Arduino reference](https://www.arduino.cc/reference/en/language/structure/control-structure/while/)  
 Any come in while will continue to happen as long as the condition is true.  
@@ -44,8 +44,8 @@ In "class 4 - color arrays.ino" it's used to keep the variable we're using to se
    
 remainder = dividend % divisor.     
 hue_move will never equal or go over 8. It'll just keep wrapping around   
-7%8= 7, 8%8=0, 9%8=1, 17%8=1, 871498174%8= 6  
-You can use [this calculator](https://www.wolframalpha.com/input/?i=9%257%3D) to try it out  
+1%8=1, 7%8= 7, 8%8=0, 9%8=1, 17%8=1, 871498174%8= 6  
+You can use [this calculator](https://www.wolframalpha.com/input/?i=9%258%3D) to try it out  
 
 
   
