@@ -15,4 +15,7 @@
 [Code zip](https://downgit.github.io/#/home?url=https://github.com/BleepLabs/Arduino-Light-And-Sound/tree/master/Class_3)    
 [Code prompts](https://github.com/BleepLabs/Arduino-Light-And-Sound/wiki/Class-3---prompts)
 
-  
+### Class 4     
+[Code notes](https://github.com/BleepLabs/Arduino-Light-And-Sound/wiki/Class-3-notes)  
+[Code zip](https://downgit.github.io/#/home?url=https://github.com/BleepLabs/Arduino-Light-And-Sound/tree/master/Class_4)    
+[Code prompts](https://github.com/BleepLabs/Arduino-Light-And-Sound/wiki/Class-4---prompts)  
