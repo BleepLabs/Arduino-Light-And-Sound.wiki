@@ -1,0 +1,20 @@
+Often we have an analogRead return a value that's considerably differnt that that last reading.  
+This is fine but want if you want the pot or other device to have a smoother response and not jump from one place to another.  
+All you need to do is interpolate between values.  Here's a basic example:  
+  
+`raw_reading = analogRead(A0);`  
+   
+`if (raw_reading < interpolated_output){`    
+&nbsp;&nbsp;`interpolated_output++;`    
+`}`    
+
+`if (raw_reading > interpolated_output){`    
+&nbsp;&nbsp;`interpolated_output--;`    
+`}`   
+  
+interpolated_output can never move by more that 1 so will always be chasing the raw _reading.  
+Try out this code and open the serial plotter in the Tools menu to easily visualize it.  
+
+
+
+
