@@ -1,4 +1,4 @@
-When adding any code, as yourself how fast should it be happening.  
+When adding any code, ask yourself how fast each function should be happening.  
 Should it be going as fast as possible in the "bottom" of the loop or should it be in a "timing if", and if so at what interval?  
   
 `digitalRead` can be done in the bottom of the loop. It good to read them quickly so they feel responsive.  
