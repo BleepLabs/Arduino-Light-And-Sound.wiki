@@ -1,5 +1,5 @@
 Color Arrays
-* make a second color array and have the one line switch between arrays at a certain rate or due to a control input
+* Make a second color array and have the one line switch between arrays at a certain rate or due to a control input
 * Use a new LFO to move the line up and down
 * Instead of a line, make random dots in a certain section of the screen.
 
