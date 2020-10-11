@@ -37,7 +37,7 @@ This means you can get code stuck in it indefinitely.
 ### % 
 [Arduino reference](https://www.arduino.cc/reference/en/language/structure/arithmetic-operators/remainder/)  
 Modulo aka reminder is similar to what we just did with `while` but only works on integers.  
-In "class 4 - color arrays.ino" it's used to keep the variable we're using to select a value from an arry for going over 7 but also retain the remainder
+In [this line](https://github.com/BleepLabs/Arduino-Light-And-Sound/blob/ff036942cc4a3846b8bee424c48770cb2e3c927e/Class_4/Class_4_-_1_-_bitmap/Class_4_-_1_-_bitmap.ino#L91) of "class 4 - color arrays.ino" it's used to keep the variable we're using to select a value from an arry for going over 7 but also retain the remainder
   
 `hue_move = lfo[1] + x_count;`  
 `hue_move %= 8; //hue_move = hue_move % 8`  
