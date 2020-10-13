@@ -13,7 +13,7 @@ All you need to do is interpolate between values.  Here's a basic example of lin
 `}`   
   
 interpolated_output can never move by more that 1 so will always be chasing the raw _reading.  
-[Try out this code]{https://github.com/BleepLabs/Arduino-Light-And-Sound/blob/master/Class_4/Interpolation_example/Interpolation_example.ino) and open the serial plotter in the Tools menu to easily visualize it.  
+[Try out this code](https://github.com/BleepLabs/Arduino-Light-And-Sound/blob/master/Class_4/Interpolation_example/Interpolation_example.ino) and open the serial plotter in the Tools menu to easily visualize it.  
   
 For exponential interpolation you could do something like this.  
 Everything should be a float. 
