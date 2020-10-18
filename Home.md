@@ -25,8 +25,11 @@ Notes:
 [Code prompts](https://github.com/BleepLabs/Arduino-Light-And-Sound/wiki/Class-4-prompts)  
   
 
-### Class 5       
+### Class 5    
+Notes:  
+[Audio design tool](https://github.com/BleepLabs/Arduino-Light-And-Sound/wiki/Audio-tool)     
+[Intro to Synthesis](https://github.com/BleepLabs/Arduino-Light-And-Sound/wiki/Into-to-Synthesis)  
 [Breadboard setup](https://github.com/BleepLabs/Arduino-Light-And-Sound/blob/master/extras/Class%205%20breadboard%20setup.pdf)  
-[Intro to Syntehesis](https://github.com/BleepLabs/Arduino-Light-And-Sound/wiki/Into-to-Synthesis)  
+  
 [Code zip](https://downgit.github.io/#/home?url=https://github.com/BleepLabs/Arduino-Light-And-Sound/tree/master/Class_5)    
 [Code prompts](https://github.com/BleepLabs/Arduino-Light-And-Sound/wiki/Class-5-prompts)  
