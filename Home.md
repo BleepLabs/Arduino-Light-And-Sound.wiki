@@ -23,3 +23,9 @@ Notes:
   
 [Code zip](https://downgit.github.io/#/home?url=https://github.com/BleepLabs/Arduino-Light-And-Sound/tree/master/Class_4)    
 [Code prompts](https://github.com/BleepLabs/Arduino-Light-And-Sound/wiki/Class-4-prompts)  
+  
+
+### Class 5       
+[Intro to Syntehesis](https://github.com/BleepLabs/Arduino-Light-And-Sound/wiki/Into-to-Synthesis)  
+[Code zip](https://downgit.github.io/#/home?url=https://github.com/BleepLabs/Arduino-Light-And-Sound/tree/master/Class_5)    
+[Code prompts](https://github.com/BleepLabs/Arduino-Light-And-Sound/wiki/Class-5-prompts)  
