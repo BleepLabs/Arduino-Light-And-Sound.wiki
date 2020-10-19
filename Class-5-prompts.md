@@ -4,7 +4,7 @@ Two sounds:
 * Make the LEDs fade out after the button is released rather than just turning on and off
   
 Sequencer:  
-* Add a third sound with a [pink noise](https://www.pjrc.com/teensy/gui/?info=AudioSynthNoisePink) and an envelope module
+* Add a third sound with a [pink noise](https://www.pjrc.com/teensy/gui/?info=AudioSynthNoisePink) going though an envelope module to an open mixer channel.
   
 Class 4 code:  
 * Think about adding these event based sounds to existing code examples or things you have made
