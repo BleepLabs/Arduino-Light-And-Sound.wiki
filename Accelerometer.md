@@ -3,8 +3,8 @@ Usage instructions in [this code](https://github.com/BleepLabs/Arduino-Light-And
   
 It connects easily to the Teensy with just 4 pins:   
 'G' - Ground, anywhere on the the blue row  
-'D' - i2c data, Teensy pin 18  
-'C' - i2c clock, Teensy pin 19  
+'D' - i2c data, Teensy pin 18 aka A4
+'C' - i2c clock, Teensy pin 19 aka A5   
 '+' - 3.3V power, anywhere on the the red row  
     
 ![](https://raw.githubusercontent.com/BleepLabs/Arduino-Light-And-Sound/master/extras/accelo-back.jpg)  
