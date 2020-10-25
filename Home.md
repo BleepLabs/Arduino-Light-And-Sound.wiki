@@ -32,4 +32,9 @@ Notes:
 [Breadboard setup](https://github.com/BleepLabs/Arduino-Light-And-Sound/blob/master/extras/Class%205%20breadboard%20setup.pdf)  
   
 [Code zip](https://downgit.github.io/#/home?url=https://github.com/BleepLabs/Arduino-Light-And-Sound/tree/master/Class_5)    
-[Code prompts](https://github.com/BleepLabs/Arduino-Light-And-Sound/wiki/Class-5-prompts)  
+[Code prompts](https://github.com/BleepLabs/Arduino-Light-And-Sound/wiki/Class-5-prompts)   
+  
+### Class 6    
+Notes:    
+[Photocells](https://github.com/BleepLabs/Arduino-Light-And-Sound/wiki/Photocells)
+[Accelerometer](https://github.com/BleepLabs/Arduino-Light-And-Sound/wiki/Accelerometer)  
