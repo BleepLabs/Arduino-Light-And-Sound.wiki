@@ -45,4 +45,5 @@ Notes:
 
 ### Class 7    
 Notes:    
-[Audio adapter board usage](https://github.com/BleepLabs/Arduino-Light-And-Sound/wiki/Audio-adapter-board)   
+[Audio adapter board usage](https://github.com/BleepLabs/Arduino-Light-And-Sound/wiki/Audio-adapter-board)    
+[Audio and modular signal levels](https://github.com/BleepLabs/Arduino-Light-And-Sound/wiki/Audio-and-Modular-Signal-Levels)   
