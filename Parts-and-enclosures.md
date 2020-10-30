@@ -17,4 +17,5 @@ There are [USB panel mounts](https://www.adafruit.com/product/937) and [DC barre
 **Stepped drill bit**  
 [Fancy](https://www.lowes.com/pd/Southwire-3-8-in-High-Speed-Steel-11-Step-Drill-Bit/1000056661), [works totally fine](https://www.harborfreight.com/power-tools/drill-driver-bits/step-drill-bits/3-piece-titanium-nitride-coated-high-speed-steel-step-drills-91616.html). These bits work great for metal or plastic and easily cut any size hold you might need.   
    
+**Power**  
 See [this guide](https://github.com/BleepLabs/Arduino-Light-And-Sound/wiki/Powering-your-device)  on powering your device
