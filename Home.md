@@ -47,3 +47,8 @@ Notes:
 Notes:    
 [Audio adapter board usage](https://github.com/BleepLabs/Arduino-Light-And-Sound/wiki/Audio-adapter-board)    
 [Audio and modular signal levels](https://github.com/BleepLabs/Arduino-Light-And-Sound/wiki/Audio-and-Modular-Signal-Levels)   
+https://github.com/BleepLabs/Arduino-Light-And-Sound/wiki/General-resources-for-Arduino,-synths,-and-more
+https://github.com/BleepLabs/Arduino-Light-And-Sound/wiki/Adding-more-pins-with-multiplexers-and-shift-registers
+https://github.com/BleepLabs/Arduino-Light-And-Sound/wiki/Powering-your-device
+parts and enclosures to finish a device
+https://github.com/BleepLabs/Arduino-Light-And-Sound/wiki/SPI,-i2c,-and-other-serial-communication-methods
