@@ -45,10 +45,10 @@ Notes:
 
 ### Class 7    
 Notes:    
-[Audio adapter board usage](https://github.com/BleepLabs/Arduino-Light-And-Sound/wiki/Audio-adapter-board)    
-[Audio and modular signal levels](https://github.com/BleepLabs/Arduino-Light-And-Sound/wiki/Audio-and-Modular-Signal-Levels)   
-https://github.com/BleepLabs/Arduino-Light-And-Sound/wiki/General-resources-for-Arduino,-synths,-and-more
-https://github.com/BleepLabs/Arduino-Light-And-Sound/wiki/Adding-more-pins-with-multiplexers-and-shift-registers
-https://github.com/BleepLabs/Arduino-Light-And-Sound/wiki/Powering-your-device
-parts and enclosures to finish a device
-https://github.com/BleepLabs/Arduino-Light-And-Sound/wiki/SPI,-i2c,-and-other-serial-communication-methods
+[Audio adapter board usage](https://github.com/BleepLabs/Arduino-Light-And-Sound/wiki/Audio-adapter-board)      
+[Audio and modular signal levels](https://github.com/BleepLabs/Arduino-Light-And-Sound/wiki/Audio-and-Modular-Signal-Levels)     
+[Adding more i/o pins to your teensy](https://github.com/BleepLabs/Arduino-Light-And-Sound/wiki/Adding-more-pins-with-multiplexers-and-shift-registers)  
+[General Arduino, synth, DIY, etc resources](https://github.com/BleepLabs/Arduino-Light-And-Sound/wiki/General-resources-for-Arduino,-synths,-and-more)  
+[Parts and enclosures to finish a device](https://github.com/BleepLabs/Arduino-Light-And-Sound/wiki/Parts-and-enclosures)  
+[Powering your device](https://github.com/BleepLabs/Arduino-Light-And-Sound/wiki/Powering-your-device)  
+[SPI, i2c, and serial](https://github.com/BleepLabs/Arduino-Light-And-Sound/wiki/SPI,-i2c,-and-other-serial-communication-methods)  
