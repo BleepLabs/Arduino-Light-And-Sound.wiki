@@ -43,3 +43,6 @@ Notes:
   
 [Code zip](https://downgit.github.io/#/home?url=https://github.com/BleepLabs/Arduino-Light-And-Sound/tree/master/Class_6)    
 
+### Class 7    
+Notes:    
+[Audio adapter board usage](https://github.com/BleepLabs/Arduino-Light-And-Sound/wiki/Audio-adapter-board)   
