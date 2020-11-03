@@ -53,5 +53,6 @@ Notes:
 [Powering your device](https://github.com/BleepLabs/Arduino-Light-And-Sound/wiki/Powering-your-device)  
 [SPI, i2c, and serial](https://github.com/BleepLabs/Arduino-Light-And-Sound/wiki/SPI,-i2c,-and-other-serial-communication-methods)  
   
+### Extra  
 [LED screen info](https://github.com/BleepLabs/Arduino-Light-And-Sound/wiki/LED-screen-info)  
 [DIN MIDI i/o](https://github.com/BleepLabs/Arduino-Light-And-Sound/wiki/MIDI-in-out-schematics)  
