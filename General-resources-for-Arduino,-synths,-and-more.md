@@ -1,3 +1,7 @@
+##Soldering  
+[My soldering guide](http://bleeplabs.com/kits/)  
+  
+
 ## Arduino  
   
 [The Arduino Projects book](https://bastiaanvanhengel.files.wordpress.com/2016/06/arduino_projects_book.pdf) (Full PDF)  
