@@ -1,4 +1,5 @@
-Soldering your device together and putting it in an enclosure is a great way to keep it operating consistently. Here are a few parts and tips to get you going.  
+Soldering your device together and putting it in an enclosure is a great way to keep it operating consistently. Here are a few parts and tips to get you going.   
+[Adafruit](https://www.adafruit.com/) and [Sparkfun](https://www.sparkfun.com/) are great places to get all kinds of things from.   
   
 [**Permaproto PCBs**](https://www.adafruit.com/product/1606)   
 Arranged just like a breadboard, these protoboards make soldering everything together much easier. You can also get a [similar one](https://www.mouser.com/ProductDetail/BusBoard-Prototype-Systems/BR1/?qs=%2Fha2pyFadugkHW63VX3VlZ93%2F4BUgkum3IhpOmlWw0U%3D) from mouser.  
