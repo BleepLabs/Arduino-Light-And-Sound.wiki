@@ -3,6 +3,7 @@ Soldering your device together and putting it in an enclosure is a great way to 
   
 [**Permaproto PCBs**](https://www.adafruit.com/product/1606)   
 Arranged just like a breadboard, these protoboards make soldering everything together much easier. You can also get a [similar one](https://www.mouser.com/ProductDetail/BusBoard-Prototype-Systems/BR1/?qs=%2Fha2pyFadugkHW63VX3VlZ93%2F4BUgkum3IhpOmlWw0U%3D) from mouser.  
+You can find soldering info half way down [this page](https://bleeplabs.com/kits/).   
   
 **Headers**  
 Use [these](https://www.amazon.com/ZYAMY-2-54mm-Female-Straight-Connector/dp/B0778F2MLW/ref=sr_1_3?dchild=1&keywords=1x40+2.54+header+female&qid=1604083552&sr=8-3) (unfortunately I can only find the right size on the bad site) to mount your teensy to the protoboards so you don't risk damaging it and to allow swapping it out for other teensys.  Just chop them down to size.   
